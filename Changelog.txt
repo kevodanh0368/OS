@@ -1,0 +1,36 @@
+Thank you for using Anhdv Boot.
+==============================
+
+Homepage: https://anhdvboot.com
+Shop: https://anhdvshop.com
+Blog IT: https://anh-dv.com
+Fanpage: fb.com/anhdvboot
+==============================
+
+Lưu ý: sản phẩm chỉ được bán tại địa chỉ duy nhất https://anhdvshop.com
+Mọi nơi khác địa chỉ trên đều là sản phẩm giả mạo.
+Xem hướng dẫn sử dụng ở mục Use_Manual, hay ở Help trên màn hình của WinPE
+Cám ơn các bạn đã tin dùng.
+==============================
+
+Anhdv Boot 2026 v26.2 (10/04/2026)
+
+Xem đầy đủ tại: https://anhdvboot.com/lich-su-thay-doi/
+
+- Công cụ tạo boot mới giao diện trực quan. 
+- Thêm tính năng khởi động WinPE từ menu Windows hoặc tích hợp WinPE vào ổ cứng không cần USB
+- Hiện các phần mềm quét virus đã có khả năng tự lưu file để quét offline lần sau
+- Cập nhật một số phần mềm mới: Ultraview, Core Temp, Cpuz, Hwinfo...
+- Sửa lỗi một số ít máy không chạy setup.exe bộ cài windows (Cài qua Winsetup không bị).
+
+
+------- English ------
+
+See full details at: https://anhdvboot.com/en/changelog/
+
+- New boot creation tool with intuitive interface. 
+- Added feature to boot WinPE from the Windows menu or integrate WinPE into the hard drive without needing a USB.
+- Now antivirus software can automatically save files for offline scanning later.
+- Updated several software programs: Ultraview, Core Temp, Cpuz, Hwinfo...
+- Fixed a small number of machines that did not run setup.exe of the Windows installer (installation via Winsetup was not affected).
+==============================
